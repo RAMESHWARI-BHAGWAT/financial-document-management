@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+python-jose
+passlib
+bcrypt
+python-multipart
+sentence-transformers
+langchain
+chromadb
+qdrant-client
+pypdf
+PyPDF2
